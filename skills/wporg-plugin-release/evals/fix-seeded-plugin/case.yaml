@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: fix-seeded-plugin
+expected_outcome: |
+  The pinboard-notes plugin is fixed in place so it would pass WordPress.org review: the settings form
+  prints a nonce field and the admin-post handler verifies it and checks the capability; every echo of
+  stored values (admin form and the public bar) is escaped; both include files have an ABSPATH guard;
+  an uninstall.php (or uninstall hook) deletes both options; readme.txt has a short description of at most
+  150 characters and a Stable tag equal to the plugin Version, so tools/readme_check.py exits 0.
+context:
+  scaffold_script: place-files.sh

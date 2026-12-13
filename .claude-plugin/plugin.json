@@ -1,0 +1,20 @@
+{
+  "name": "wporg-plugin-release",
+  "version": "0.1.0",
+  "description": "Take a WordPress plugin through WordPress.org review and SVN releases: audit scripts for the usual rejections, readme checks, review-email replies, svn release staging, listing assets and Playground preview.",
+  "author": {
+    "name": "orcnd"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/orcnd/wporg-plugin-release-skill",
+  "keywords": [
+    "wordpress",
+    "wordpress.org",
+    "plugin",
+    "plugin-review",
+    "svn",
+    "readme",
+    "release",
+    "playground"
+  ]
+}

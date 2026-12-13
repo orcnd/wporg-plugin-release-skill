@@ -1,0 +1,9 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/post-new.php",
+  "preferredVersions": { "php": "8.2", "wp": "latest" },
+  "steps": [
+    { "step": "login" },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "table-tidy" }, "options": { "activate": true } }
+  ]
+}

@@ -1,0 +1,42 @@
+Subject: [WordPress Plugin Directory] Review in Progress: Order Badge
+
+Hello,
+
+There are issues with your plugin code preventing it from being approved immediately. We have pended your
+submission in order to help you correct all issues so that it may be approved and published.
+
+## Calling files remotely
+
+Offloading images, js, css, and other scripts to your servers or any remote service (like Google, MaxCDN,
+jQuery.com etc) is disallowed. When you call remote data you introduce an unnecessary dependency on another
+site. Please include all files within your plugin.
+
+Example(s) from your plugin:
+order-badge.php:33 wp_enqueue_script( 'confetti', 'https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js', array(), '1.9.3', true );
+
+## Data Must be Sanitized, Escaped, and Validated
+
+When you include POST/GET/REQUEST/FILE calls in your plugin, it's important to sanitize, validate, and escape
+them. Sanitize early, escape late, always validate.
+
+Example(s) from your plugin:
+order-badge.php:65 update_option( 'badge_text', $_POST['badge_text'] );
+order-badge.php:49 <input type="text" name="badge_text" value="<?php echo get_option( 'badge_text', 'New' ); ?>">
+
+## Generic function/class/define/namespace/option names
+
+All plugins must have unique function names, namespaces, defines, class and option names. This prevents your
+plugin from conflicting with other plugins or themes. Use a prefix of at least 4 characters.
+
+Example(s) from your plugin:
+order-badge.php:18 define( 'BADGE_VERSION', '0.3.0' );
+order-badge.php:27 function badge_init() {
+order-badge.php:60 function save_settings() {
+
+Note: the examples are not exhaustive. Please check your whole plugin for each issue, not only the lines shown.
+
+Your next steps: fix your plugin, test it on a clean WordPress installation, upload an updated version from the
+"Add your plugin" page, and reply to this email telling us that you have updated it, with anything we should know.
+
+--
+WordPress Plugins Team | plugins@wordpress.org

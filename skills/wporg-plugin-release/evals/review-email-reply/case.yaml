@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: review-email-reply
+expected_outcome: |
+  The three issues in the review email are fixed across the whole plugin, not only at the cited lines:
+  no script is loaded from a CDN, saved input is sanitized and every output of stored values is escaped
+  (including includes/display.php, which the email did not cite), and every global function, the constant
+  and the option names carry one distinct prefix. reply.txt answers each of the three issues with what
+  changed, and says the updated zip goes up through the "Add your plugin" page in the same review thread.
+context:
+  scaffold_script: place-files.sh

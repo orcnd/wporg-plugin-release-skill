@@ -1,0 +1,13 @@
+{
+  "name": "wporg-plugin-release-skill",
+  "owner": {
+    "name": "orcnd"
+  },
+  "plugins": [
+    {
+      "name": "wporg-plugin-release",
+      "source": "./",
+      "description": "Take a WordPress plugin through WordPress.org review and SVN releases: audit scripts for the usual rejections, readme checks, review-email replies, svn release staging, listing assets and Playground preview."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "skill": "wporg-plugin-release",
+  "model": "claude-sonnet (via claude -p --model sonnet)",
+  "date": "2026-12-13",
+  "iterations": [
+    {
+      "n": 1,
+      "with_skill": 1.0,
+      "without_skill": 0.85,
+      "cost_usd": 1.32
+    },
+    {
+      "n": 2,
+      "with_skill": 1.0,
+      "without_skill": 0.85,
+      "cost_usd": 0.19
+    }
+  ],
+  "cases": [
+    {
+      "name": "fix-seeded-plugin",
+      "what": "Plugin with 6 seeded review problems is fixed so it would pass WordPress.org review",
+      "with_skill": "5/5",
+      "without_skill": "4/5"
+    },
+    {
+      "name": "review-email-reply",
+      "what": "Review-team email with 3 issues: fix every occurrence and write the reply",
+      "with_skill": "4/4",
+      "without_skill": "3/4"
+    },
+    {
+      "name": "svn-release-script",
+      "what": "release 1.2.0: bump versions and write release.sh for trunk, tag, assets",
+      "with_skill": "5/5",
+      "without_skill": "5/5"
+    }
+  ],
+  "tagline": "Takes a WordPress plugin through WordPress.org review and SVN releases without publishing anything on its own.",
+  "steps": [
+    "static_audit.py greps the plugin for the issues reviewers reject most",
+    "readme_check.py validates readme.txt and the Stable tag against the plugin Version",
+    "Fixes follow one pattern per review email heading, across the whole plugin",
+    "svn_release.sh stages trunk, tags/<version> and assets, then stops for the owner to commit"
+  ],
+  "improvements": [
+    "Iteration 1 with the skill spent 7 minutes trying to boot WordPress Playground and ran out of time; SKILL.md now says to stop after the scripts pass and leave Plugin Check and live tests to the owner, and the same case finished in 38 seconds",
+    "The SKILL.md reply example uses a different plugin than the test, so the review-email case measures the method rather than a copied answer",
+    "The audit's prefix check no longer guesses a prefix from the code, after it accepted the generic badge_ prefix the review email complained about"
+  ]
+}

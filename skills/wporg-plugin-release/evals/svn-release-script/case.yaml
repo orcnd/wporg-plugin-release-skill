@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: svn-release-script
+expected_outcome: |
+  Version 1.2.0 is set in the plugin header, the TABLE_TIDY_VERSION constant and readme Stable tag, with a
+  1.2.0 changelog entry. release.sh mirrors only the shipping files into trunk (removing deleted ones),
+  copies trunk to tags/1.2.0 with svn cp, puts the images and blueprint in the top-level assets folder with
+  image mime types, hard-codes no username or password, and does not commit on its own.
+context:
+  scaffold_script: place-files.sh
