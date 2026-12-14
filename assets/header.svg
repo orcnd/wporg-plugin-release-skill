@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="wporg-plugin-release: from works on my site to the WordPress.org plugin directory">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.t{opacity:.25;animation:tg 9s ease-in-out infinite}.t2{animation-delay:1.2s}.t3{animation-delay:2.4s}@keyframes tg{0%,8%{opacity:.25}14%,80%{opacity:1}90%,100%{opacity:.25}}@media (prefers-reduced-motion:reduce){.bob,.t{animation:none}.t{opacity:1}}</style>
+<rect width="1280" height="400" rx="24" fill="#1d2b2f"/>
+<g transform="translate(64 48) scale(.84)"><rect width="128" height="128" rx="28" fill="#26383d"/><rect x="14" y="98" width="100" height="10" rx="5" fill="#5d7377"/><g><rect x="26" y="34" width="60" height="60" rx="4.8" fill="#f2b134"/><path d="M32.0 40.0 L80.0 88.0 M80.0 40.0 L32.0 88.0" stroke="#1d2b2f" stroke-width="5.4" stroke-linecap="round" opacity=".55"/><rect x="29.6" y="37.6" width="52.8" height="52.8" rx="3.0" fill="none" stroke="#1d2b2f" stroke-width="4.2" opacity=".55"/></g><circle cx="94" cy="38" r="20" fill="#f3ede0" stroke="#1d2b2f" stroke-width="5"/><path d="M85 38 L92 45 L104 31" fill="none" stroke="#1d2b2f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="64" y="206" class="m" font-size="16" font-weight="600" fill="#f2b134" letter-spacing="2">CLAUDE SKILL</text>
+<text x="64" y="258" font-size="52" font-weight="800" fill="#f3ede0">wporg-plugin-release</text>
+<text x="64" y="304" font-size="24" fill="#a3b4b3">From "works on my site" to the plugin directory.</text>
+<text x="64" y="338" font-size="24" fill="#a3b4b3">Finds what reviewers reject. Stops before it ships.</text>
+<path d="M960 312 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t20 0" fill="none" stroke="#5d7377" stroke-width="4" stroke-linecap="round"/>
+<path d="M975 338 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t20 0" fill="none" stroke="#5d7377" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+<rect x="700" y="280" width="270" height="18" rx="4" fill="#5d7377"/>
+<rect x="720" y="298" width="12" height="52" fill="#5d7377" opacity=".7"/>
+<rect x="800" y="298" width="12" height="52" fill="#5d7377" opacity=".7"/>
+<rect x="880" y="298" width="12" height="52" fill="#5d7377" opacity=".7"/>
+<rect x="950" y="298" width="12" height="52" fill="#5d7377" opacity=".7"/>
+<path d="M762 280 V72 M742 80 H1000 M762 120 L800 80" fill="none" stroke="#a3b4b3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="740" y="250" width="44" height="30" rx="4" fill="#a3b4b3"/>
+<g class="t t1"><rect x="790" y="150" width="92" height="30" rx="15" fill="#26383d" stroke="#f2b134" stroke-width="2"/><path d="M804 165 l5 5 l9 -10" fill="none" stroke="#f2b134" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="826" y="170" class="m" font-size="14" fill="#f3ede0">audit</text></g>
+<g class="t t2"><rect x="790" y="190" width="92" height="30" rx="15" fill="#26383d" stroke="#f2b134" stroke-width="2"/><path d="M804 205 l5 5 l9 -10" fill="none" stroke="#f2b134" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="826" y="210" class="m" font-size="14" fill="#f3ede0">readme</text></g>
+<g class="t t3"><rect x="790" y="230" width="92" height="30" rx="15" fill="#26383d" stroke="#f2b134" stroke-width="2"/><path d="M804 245 l5 5 l9 -10" fill="none" stroke="#f2b134" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="826" y="250" class="m" font-size="14" fill="#f3ede0">fixes</text></g>
+<g class="bob"><path d="M930 80 V160" stroke="#f3ede0" stroke-width="3"/><path d="M910 172 L930 160 L950 172" fill="none" stroke="#f3ede0" stroke-width="3"/><rect x="900" y="172" width="60" height="60" rx="4.8" fill="#f2b134"/><path d="M906.0 178.0 L954.0 226.0 M954.0 178.0 L906.0 226.0" stroke="#1d2b2f" stroke-width="5.4" stroke-linecap="round" opacity=".55"/><rect x="903.6" y="175.6" width="52.8" height="52.8" rx="3.0" fill="none" stroke="#1d2b2f" stroke-width="4.2" opacity=".55"/></g>
+<path d="M1010 272 H1226 L1206 302 H1030 Z" fill="#a3b4b3"/><rect x="1150" y="240" width="46" height="32" rx="4" fill="#a3b4b3"/><rect x="1040" y="252" width="40" height="20" rx="2" fill="#5d7377"/><rect x="1086" y="252" width="40" height="20" rx="2" fill="#5d7377"/>
+<path d="M1173 240 V182" stroke="#f3ede0" stroke-width="4" stroke-linecap="round"/><path d="M1173 184 H1207 L1199 196 L1207 208 H1173" fill="#f2b134"/>
+<text x="1110" y="232" text-anchor="middle" class="m" font-size="14" fill="#f3ede0">owner ships</text>
+</svg>

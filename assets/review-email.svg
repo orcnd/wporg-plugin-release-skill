@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Review email: every issue fixed across the plugin, one reply part per issue">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="300" rx="24" fill="#1d2b2f"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#f3ede0">A review email comes back</text>
+<rect x="60" y="80" width="320" height="190" rx="14" fill="#26383d"/>
+<text x="82" y="116" font-size="19" font-weight="700" fill="#f3ede0">The email</text><text x="82" y="140" font-size="14" fill="#a3b4b3">3 issues, a few cited lines</text>
+<rect x="82" y="160" width="10" height="10" rx="2" fill="#a3b4b3"/><text x="102" y="170" font-size="15" fill="#f3ede0">Nonces</text>
+<rect x="82" y="194" width="10" height="10" rx="2" fill="#a3b4b3"/><text x="102" y="204" font-size="15" fill="#f3ede0">Escaping</text>
+<rect x="82" y="228" width="10" height="10" rx="2" fill="#a3b4b3"/><text x="102" y="238" font-size="15" fill="#f3ede0">Generic prefix</text>
+<path d="M390 175 H430" stroke="#f2b134" stroke-width="4"/><path d="M432 175 l-12 -7 v14 z" fill="#f2b134"/>
+<rect x="440" y="80" width="320" height="190" rx="14" fill="#26383d"/>
+<text x="462" y="116" font-size="19" font-weight="700" fill="#f3ede0">The fix</text><text x="462" y="140" font-size="14" fill="#a3b4b3">every occurrence, not only the cited lines</text>
+<rect x="462" y="160" width="10" height="10" rx="2" fill="#f2b134"/><text x="482" y="170" font-size="15" fill="#f3ede0">all form handlers</text>
+<rect x="462" y="194" width="10" height="10" rx="2" fill="#f2b134"/><text x="482" y="204" font-size="15" fill="#f3ede0">every echo</text>
+<rect x="462" y="228" width="10" height="10" rx="2" fill="#f2b134"/><text x="482" y="238" font-size="15" fill="#f3ede0">every global name</text>
+<path d="M770 175 H810" stroke="#f2b134" stroke-width="4"/><path d="M812 175 l-12 -7 v14 z" fill="#f2b134"/>
+<rect x="820" y="80" width="320" height="190" rx="14" fill="#26383d"/>
+<text x="842" y="116" font-size="19" font-weight="700" fill="#f3ede0">The reply</text><text x="842" y="140" font-size="14" fill="#a3b4b3">one short part per issue</text>
+<rect x="842" y="160" width="10" height="10" rx="2" fill="#f2b134"/><text x="862" y="170" font-size="15" fill="#f3ede0">1. Nonces: fixed</text>
+<rect x="842" y="194" width="10" height="10" rx="2" fill="#f2b134"/><text x="862" y="204" font-size="15" fill="#f3ede0">2. Escaping: fixed</text>
+<rect x="842" y="228" width="10" height="10" rx="2" fill="#f2b134"/><text x="862" y="238" font-size="15" fill="#f3ede0">3. Prefix: fixed</text>
+</svg>

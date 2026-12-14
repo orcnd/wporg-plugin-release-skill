@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Inspection line: audit, manifest, repair, loading bay">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="400" rx="24" fill="#1d2b2f"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#f3ede0">Four stations before the dock</text>
+<text x="60" y="80" font-size="15" fill="#a3b4b3">Each station is a script or a reference file in the skill.</text>
+<rect x="60" y="136" width="1080" height="12" rx="6" fill="#5d7377"/>
+<rect x="60" y="170" width="250" height="200" rx="14" fill="#26383d"/>
+<circle cx="185" cy="142" r="14" fill="#1d2b2f" stroke="#f2b134" stroke-width="5"/><text x="185" y="147" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#f2b134">1</text>
+<text x="82" y="206" font-size="20" font-weight="700" fill="#f3ede0">Audit</text>
+<text x="82" y="232" class="m" font-size="14" fill="#f2b134">static_audit.py</text>
+<text x="82" y="266" font-size="15" fill="#a3b4b3">nonces, capabilities</text>
+<text x="82" y="291" font-size="15" fill="#a3b4b3">escaping, sanitizing</text>
+<text x="82" y="316" font-size="15" fill="#a3b4b3">ABSPATH, prefixes</text>
+<text x="82" y="341" font-size="15" fill="#a3b4b3">remote calls, eval, SQL</text>
+<rect x="335" y="170" width="250" height="200" rx="14" fill="#26383d"/>
+<circle cx="460" cy="142" r="14" fill="#1d2b2f" stroke="#f2b134" stroke-width="5"/><text x="460" y="147" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#f2b134">2</text>
+<text x="357" y="206" font-size="20" font-weight="700" fill="#f3ede0">Manifest</text>
+<text x="357" y="232" class="m" font-size="14" fill="#f2b134">readme_check.py</text>
+<text x="357" y="266" font-size="15" fill="#a3b4b3">header fields</text>
+<text x="357" y="291" font-size="15" fill="#a3b4b3">short description ≤ 150</text>
+<text x="357" y="316" font-size="15" fill="#a3b4b3">tags ≤ 5, Tested up to</text>
+<text x="357" y="341" font-size="15" fill="#a3b4b3">Stable tag = Version</text>
+<rect x="610" y="170" width="250" height="200" rx="14" fill="#26383d"/>
+<circle cx="735" cy="142" r="14" fill="#1d2b2f" stroke="#f2b134" stroke-width="5"/><text x="735" y="147" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#f2b134">3</text>
+<text x="632" y="206" font-size="20" font-weight="700" fill="#f3ede0">Repair</text>
+<text x="632" y="232" class="m" font-size="14" fill="#f2b134">review-rejections.md</text>
+<text x="632" y="266" font-size="15" fill="#a3b4b3">one fix pattern per</text>
+<text x="632" y="291" font-size="15" fill="#a3b4b3">review email heading</text>
+<text x="632" y="316" font-size="15" fill="#a3b4b3">applied to every</text>
+<text x="632" y="341" font-size="15" fill="#a3b4b3">occurrence</text>
+<rect x="885" y="170" width="250" height="200" rx="14" fill="#26383d"/>
+<circle cx="1010" cy="142" r="14" fill="#1d2b2f" stroke="#f2b134" stroke-width="5"/><text x="1010" y="147" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#f2b134">4</text>
+<text x="907" y="206" font-size="20" font-weight="700" fill="#f3ede0">Loading bay</text>
+<text x="907" y="232" class="m" font-size="14" fill="#f2b134">svn_release.sh</text>
+<text x="907" y="266" font-size="15" fill="#a3b4b3">trunk</text>
+<text x="907" y="291" font-size="15" fill="#a3b4b3">tags/&lt;version&gt;</text>
+<text x="907" y="316" font-size="15" fill="#a3b4b3">assets/</text>
+<text x="907" y="341" font-size="15" fill="#a3b4b3">stops at svn status</text>
+</svg>
